@@ -2,7 +2,7 @@
 * Users should be able to login and logout
 * Visitors may create a new User account
 * Visitors (non-authenticated users) may view Clinics and associated Services and Reviews
-* Visitors may not add Services to Bag, add/edit/delete Reviews, add/edit/delete Services, create/edit/delete Clinics
+* Visitors may not add Services to Order, add/edit/delete Reviews, add/edit/delete Services, create/edit/delete Clinics
 * Visitors may log in as a demo user to interact with the site
  
 ## 2. Clinics
