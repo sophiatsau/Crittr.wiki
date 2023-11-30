@@ -5,25 +5,25 @@
     * I would like to be able to enter my email, username, and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
-  *When I enter invalid data on the sign-up form:
+  * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed and repopulate the form with my valid entries (except my password)
     * So that I can try again without needing to refill the valid entries I entered
 
 ### Log In
 * As a registered and unauthorized user, I want to be able to log in to Crittr via a log-in form.
   * When I open the login modal:
-    *I would like to be able to enter my email and password on a clearly laid out form.
-    *I would like the website to log me in upon successful completion of the lob-up form.
-      *So that I can seamlessly access the site's functionality
+    * I would like to be able to enter my email and password on a clearly laid out form.
+    * I would like the website to log me in upon successful completion of the lob-up form.
+      * So that I can seamlessly access the site's functionality
   *When I enter invalid data on the log-up form:
-    *I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      *So that I can try again without needing to refill forms I entered valid data into.
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+      * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the signup and login forms to allow me to visit the site as a guest without signing up or logging in.
   * When I'm on either the /signup or /login pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
-      *So that I can test the site's features and functionality without needing to stop and enter credentials.
+      * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
@@ -67,19 +67,19 @@
 * As a logged in user, I want to be able to delete my Stores by clicking a Delete button associated with the Store on the `/user/stores` page.
   * When I'm on the `/user/stores` page:
     *I can click "Delete" to permanently delete a Store I have posted.
-      *So that I can close down my store if I want to
-    *I would like the website to confirm that I want to delete the store with a popup modal
-      *So that I don't accidentally delete a store
+      * So that I can close down my store if I want to
+    * I would like the website to confirm that I want to delete the store with a popup modal
+      * So that I don't accidentally delete a store
 
 ## Critters
-###Create Critters
+### Create Critters
 * As a logged in user with a store, I want to be able to create new Critters.
-  *When I'm on the `/stores/new` or store edit page:
-    *I should be able to click on the "create service" button.
-    *I can create and add a new service to my store.
-      *So that I can add new critters according to my business plans and kindness.
+  * When I'm on the `/stores/new` or store edit page:
+    * I should be able to click on the "create service" button.
+    * I can create and add a new service to my store.
+      * So that I can add new critters according to my business plans and kindness.
 
-###Viewing Critters
+### Viewing Critters
 * As a logged in or logged out user, I want to be able to view all the critters that a store is selling.
   * When I'm on the `/stores/:storeId` page:
     * I can view all of the store's associated critters
@@ -89,16 +89,16 @@
     * I can view all the critters I am selling
       * So that I can manage my critters
 
-###Updating Critters
+### Updating Critters
 * As a logged in user, I want to be able to edit my Critters by clicking an edit button associated with the Service.
-  *When I'm on the `/stores/new` page or `/critters/current` page:
-    *I should be able to click on the "edit service" button.
-    *I can change critters offered at my store.
+  * When I'm on the `/stores/new` page or `/critters/current` page:
+    * I should be able to click on the "edit service" button.
+    * I can change critters offered at my store.
       *So that I can change my critters according to my business plans
 
-###Deleting Critters
+### Deleting Critters
 * As a logged in user, I want to be able to delete my critters by clicking a Delete button associated with the service.
-  *When I'm on the `/stores/new` or store edit page:
-    *I should be able to click on the "delete service" button.
-    *I can change critters offered at my store.
-      *So that I can change my critters according to my business plans
+  * When I'm on the `/stores/new` or store edit page:
+    * I should be able to click on the "delete service" button.
+    * I can change critters offered at my store.
+      * So that I can change my critters according to my business plans
