@@ -1,6 +1,8 @@
 ## Landing
-![Landing](https://github.com/sophiatsau/ShrubHub/assets/137214319/18194e56-4071-4c05-92c7-b7d2394ea542)
-## Feature 1: Businesses (Create/Update Form)
-![Businesses_CreateUpdateForm](https://github.com/sophiatsau/ShrubHub/assets/137214319/fb8908d0-f146-45f4-88c7-873be7228aa3)
-## Feature 2: Products (Create/Update Form)
-![Products_CreateUpdateForm](https://github.com/sophiatsau/ShrubHub/assets/137214319/ffa4f8f9-09b7-4d5e-81a1-cf39ea576953)
+![Landing](https://github.com/sophiatsau/ScrubHub/assets/137214319/bb4ad1ea-3fc2-4826-b21d-9bb331afe842)
+
+## Feature 1: Stores (Create/Update Form)
+![Stores_CreateUpdateForm](https://github.com/sophiatsau/ScrubHub/assets/137214319/a797c90b-3e26-41fe-95ee-62d44ead2bc2)
+
+## Feature 2: Critters (Create/Update Form)
+![Critters_CreateUpdateForm](https://github.com/sophiatsau/ScrubHub/assets/137214319/3dfa26bf-d5ff-40cc-982a-2295d9e85c8b)
