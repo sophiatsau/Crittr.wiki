@@ -1,6 +1,7 @@
 ## 1. Users
 * Users should be able to login and logout
 * Visitors may create a new User account
+* Users and Visitors may connect their Google accounts to log in and/or sign up
 * Visitors (non-authenticated users) may view Shops and associated Critters and Reviews
 * Visitors may not add Critters to Order, add/edit/delete Reviews, add/edit/delete Critters, create/edit/delete Shops
 * Visitors may log in as a demo user to interact with the site
@@ -18,7 +19,7 @@
 * Users should be ale to update their address's details
 * Users should be able to delete their addresses
 
-## Critters
+## 4. Critters
 * Users should be able to view all Critters associated with a Shop
 * Users should be able to create and add Critters to their Stores
 * Users should be able to update their Critter's details only
