@@ -1,1 +1,1 @@
-![01-09-1433-schema](https://github.com/sophiatsau/Crittr/assets/137214319/9450339e-e5c8-4361-b15f-de7d00f6600d)
+![01-09-1433-schema](https://github.com/sophiatsau/Crittr/assets/137214319/a092cff1-e8ea-4f52-aa5e-776187670d70)
