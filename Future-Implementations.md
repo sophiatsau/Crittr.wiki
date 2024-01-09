@@ -1,10 +1,4 @@
 # Future Feature Implementations
-## Critters
-* Users should be able to view all Critters associated with a Shop
-* Users should be able to create and add Critters to their Stores
-* Users should be able to update their Critter's details only
-* Users should be able to delete their Critters only
-
 ## Orders
 * Users should be able to add and remove Critters to their Orders
 * Users should be able to view all Critters added to their Orders
