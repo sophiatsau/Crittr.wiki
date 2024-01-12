@@ -59,14 +59,14 @@
 
 ### Updating Shops
 * As a logged in user, I want to be able to edit my Shops by clicking an Edit button associated with the Shop on the `/profile/shops` page.
-  * When I'm on the `/profile/shops` page:
+  * Whenever I see my shop on the `/profile/shops`, `/shops`, or `/shops/:shopId` page:
     * I can click "Edit" to make permanent changes to the Shops I have
       * So that I can update business hours, profile images, and other details according to my availability and business plans.
 
 ### Deleting Shops
 * As a logged in user, I want to be able to delete my Shops by clicking a Delete button associated with the Shop on the `/profile/shops` page.
-  * When I'm on the `/profile/shops` page:
-    *I can click "Delete" to permanently delete a Shop I have posted.
+  * Whenever I see my shop on the `/profile/shops`, `/shops`, or `/shops/:shopId` page:
+    * I can click "Delete" to permanently delete a Shop I have posted.
       * So that I can close down my shop if I want to
     * I would like the website to confirm that I want to delete the shop with a popup modal
       * So that I don't accidentally delete a shop
@@ -74,10 +74,10 @@
 ## Critters
 ### Create Critters
 * As a logged in user with a shop, I want to be able to create new Critters.
-  * When I'm on the `/shops/new` or shop edit page:
+  * When I'm on the `/profile/critters` page or `/shops/:shopId` page where I own the shop:
     * I should be able to click on the "create critter" button.
     * I can create and add a new critter to my shop.
-      * So that I can add new critters according to my business plans and kindness.
+      * So that I can add new critters according to my business plans.
 
 ### Viewing Critters
 * As a logged in or logged out user, I want to be able to view all the critters that a shop is selling.
@@ -85,20 +85,20 @@
     * I can view all of the shop's associated critters
       * So that I can decide what to order
 * As a logged in user, I want to be able to view all the critters that I am selling
-  * When I'm on the `/critters/current` page:
+  * When I'm on the `/profile/critters` page:
     * I can view all the critters I am selling
       * So that I can manage my critters
 
 ### Updating Critters
 * As a logged in user, I want to be able to edit my Critters by clicking an edit button associated with the Service.
-  * When I'm on the `/shops/new` page or `/critters/current` page:
+  * When I'm on the `/profile/critters` page or `/shops/:shopId` page where I own the shop:
     * I should be able to click on the "edit critter" button.
     * I can change critters offered at my shop.
-      *So that I can change my critters according to my business plans
+      * So that I can change my critters according to my business plans
 
 ### Deleting Critters
 * As a logged in user, I want to be able to delete my critters by clicking a Delete button associated with the critter.
-  * When I'm on the `/shops/new` or shop edit page:
+  * When I'm on the `/profile/critters` page or `/shops/:shopId` page where I own the shop:
     * I should be able to click on the "delete critter" button.
     * I can change critters offered at my shop.
       * So that I can change my critters according to my business plans
