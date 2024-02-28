@@ -21,8 +21,13 @@
 
 ## 4. Critters
 * Users should be able to view all Critters associated with a Shop
-* Users should be able to create and add Critters to their Stores
+* Users should be able to create and add Critters to their Shops
 * Users should be able to update their Critter's details only
 * Users should be able to delete their Critters only
 
-
+## 5. Orders
+* Users should be able to add Critters from the same Shop to their Bag
+* Users should be able to edit the quantity of existing Critters in their Bag
+* Users should be able to remove existing Critters from their Bag
+* Users should be able to view all Critters added to their Orders
+* Users should be able to check out their Orders and complete a transaction
