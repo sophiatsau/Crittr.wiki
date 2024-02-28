@@ -1,8 +1,4 @@
 # Future Feature Implementations
-## Orders
-* Users should be able to add and remove Critters to their Orders
-* Users should be able to view all Critters added to their Orders
-* Users should be able to check out their Orders and complete a transaction
 
 # Bonus Features
 ## Google Maps API
